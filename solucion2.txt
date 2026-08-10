@@ -1,0 +1,4 @@
+Solucion del ejercicio 2
+obtener el IVA de una compra de 75584 (IVA del 16%)
+Para obtener el IVA podemos multiplicar la cantidad de la compra por .16
+El 16% de la compra es igual a 75584 * .16 = 12093.44 pesos
